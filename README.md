@@ -4,7 +4,8 @@ This repository provides code for stratigraphic interface depth prediction and
 stratigraphic condition classification using UNet-style deep learning models
 with IDW priors, geology, elevation from DTM, coordinate channels, and fault-aware
 consistency regularization. An offshore boundary soft constraint is also included.
-Spatial correlation is also explicitly considered.
+Spatial correlation is also explicitly considered. Detailed decriptions can be
+referred to Zhao et al. (2026).
 
 ## Usage Permission
 
@@ -22,3 +23,9 @@ For permission requests, please contact:
 1. Edit dataset paths in `paths.py`.
 2. Run `train_predict.py` in each stage.
 3. Run the stages sequentially from Stage I to Stage III.
+
+## Related reference
+Zhao, Z., Ju, L., Gu, X., Zou, H., Lv, Y., Liu, Z., Cai, G., & Zhang, L. (2026). 
+Transparent city-scale 3D engineering geological modeling using deep learning with
+Bayesian local refinement. Journal of Geotechnical and Geoenvironmental Engineering,
+152(11), 04026108.
